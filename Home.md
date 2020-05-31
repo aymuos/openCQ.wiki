@@ -6,3 +6,8 @@ As of 1 June 2020 .
 
 Future Releases may be implemented with VueJs.
 Integration with Subrata and Aditya's Result Management System is underway .
+
+**Soumya Mukherjee _@aymuos_** > UI & UX conceptualization and development , Project Documentation
+**Rashed Mehdi _@rash42_** > API developer , Middleware Developer , Database Co-designer.
+**Saranya Naha Roy _@asarynal_** > Database Designer , Database Administrator , API developer
+**Rishav Banerjee _@rishi1410_** > Query Designer , Database Co-designer
